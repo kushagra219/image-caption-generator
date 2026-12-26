@@ -1,0 +1,33 @@
+{% extends 'layout.html' %}
+
+{% block title %}
+Model
+{% endblock %}
+
+{% block style %}
+<style>
+    #model-page-container {
+        height: 83vh;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        margin-left: 100px;
+        margin-right: 100px;
+        padding: 0px 50px 50px 50px;
+        background-color: #e5e9ee !important;
+    }
+
+    img {
+        height: 50%;
+        width: 80%;
+    }
+</style>
+{% endblock %}
+
+{% block body %}
+<center>
+    <div id="model-page-container">
+        <h3 style="padding-top: 20px; padding-bottom: 20px;">Model</h3>
+        <img style="height: 80%;" src="static/images/model.svg" alt="VGG-16 image features and an LSTM text encoder combine to predict the next word">
+    </div>
+</center>
+{% endblock %}
